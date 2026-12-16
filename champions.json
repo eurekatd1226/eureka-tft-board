@@ -1,0 +1,314 @@
+{
+ "Ahri": {
+  "jp": "アーリ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ahri.png"
+ },
+ "Alistar": {
+  "jp": "アリスター",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Alistar.png"
+ },
+ "Amumu": {
+  "jp": "アムム",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Amumu.png"
+ },
+ "Annie": {
+  "jp": "アニー",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Annie.png"
+ },
+ "Ashe": {
+  "jp": "アッシュ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ashe.png"
+ },
+ "Aurora": {
+  "jp": "オーロラ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Aurora.png"
+ },
+ "Bard": {
+  "jp": "バード",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Bard.png"
+ },
+ "Belveth": {
+  "jp": "ベル＝ヴェス",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Belveth.png"
+ },
+ "Braum": {
+  "jp": "ブラウム",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Braum.png"
+ },
+ "Briar": {
+  "jp": "ブライアー",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Briar.png"
+ },
+ "Camille": {
+  "jp": "カミール",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Camille.png"
+ },
+ "Dr. Mundo": {
+  "jp": "ドクター・ムンド",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/DrMundo.png"
+ },
+ "Draven": {
+  "jp": "ドレイヴン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Draven.png"
+ },
+ "Ekko": {
+  "jp": "エコー",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ekko.png"
+ },
+ "Evelynn": {
+  "jp": "イブリン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Evelynn.png"
+ },
+ "Galio": {
+  "jp": "ガリオ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Galio.png"
+ },
+ "Garen": {
+  "jp": "ガレン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Garen.png"
+ },
+ "Gnar": {
+  "jp": "ナー",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gnar.png"
+ },
+ "Gragas": {
+  "jp": "グラガス",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gragas.png"
+ },
+ "Graves": {
+  "jp": "グレイブス",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Graves.png"
+ },
+ "Gwen": {
+  "jp": "グウェン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Gwen.png"
+ },
+ "Illaoi": {
+  "jp": "イラオイ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Illaoi.png"
+ },
+ "Janna": {
+  "jp": "ジャンナ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Janna.png"
+ },
+ "Jax": {
+  "jp": "ジャックス",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jax.png"
+ },
+ "Jhin": {
+  "jp": "ジン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jhin.png"
+ },
+ "Jinx": {
+  "jp": "ジンクス",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jinx.png"
+ },
+ "K'Sante": {
+  "jp": "カ・サンテ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/KSante.png"
+ },
+ "Kai'Sa": {
+  "jp": "カイ＝サ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kaisa.png"
+ },
+ "Karthus": {
+  "jp": "カーサス",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Karthus.png"
+ },
+ "Kayle": {
+  "jp": "ケイル",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kayle.png"
+ },
+ "Kayn": {
+  "jp": "ケイン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kayn.png"
+ },
+ "Kennen": {
+  "jp": "ケネン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kennen.png"
+ },
+ "Lee Sin": {
+  "jp": "リー・シン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/LeeSin.png"
+ },
+ "Leona": {
+  "jp": "レオナ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Leona.png"
+ },
+ "Lillia": {
+  "jp": "リリア",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Lillia.png"
+ },
+ "Locke": {
+  "jp": "ロック",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Locke.png"
+ },
+ "Lucian": {
+  "jp": "ルシアン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Lucian.png"
+ },
+ "Lulu": {
+  "jp": "ルル",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Lulu.png"
+ },
+ "Malzahar": {
+  "jp": "マルザハール",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Malzahar.png"
+ },
+ "Mel": {
+  "jp": "メル",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Mel.png"
+ },
+ "Miss Fortune": {
+  "jp": "ミス・フォーチュン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MissFortune.png"
+ },
+ "Mordekaiser": {
+  "jp": "モルデカイザー",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Mordekaiser.png"
+ },
+ "Naafiri": {
+  "jp": "ナフィーリ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Naafiri.png"
+ },
+ "Nasus": {
+  "jp": "ナサス",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nasus.png"
+ },
+ "Neeko": {
+  "jp": "ニーコ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Neeko.png"
+ },
+ "Nidalee": {
+  "jp": "ニダリー",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nidalee.png"
+ },
+ "Olaf": {
+  "jp": "オラフ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Olaf.png"
+ },
+ "Pyke": {
+  "jp": "パイク",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Pyke.png"
+ },
+ "Qiyana": {
+  "jp": "キヤナ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Qiyana.png"
+ },
+ "Rell": {
+  "jp": "レル",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Rell.png"
+ },
+ "Seraphine": {
+  "jp": "セラフィーン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Seraphine.png"
+ },
+ "Sett": {
+  "jp": "セト",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sett.png"
+ },
+ "Shyvana": {
+  "jp": "シヴァーナ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Shyvana.png"
+ },
+ "Sona": {
+  "jp": "ソナ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sona.png"
+ },
+ "Swain": {
+  "jp": "スウェイン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Swain.png"
+ },
+ "Syndra": {
+  "jp": "シンドラ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Syndra.png"
+ },
+ "Taric": {
+  "jp": "タリック",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Taric.png"
+ },
+ "Thresh": {
+  "jp": "スレッシュ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Thresh.png"
+ },
+ "Twisted Fate": {
+  "jp": "ツイステッド・フェイト",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/TwistedFate.png"
+ },
+ "Vayne": {
+  "jp": "ヴェイン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vayne.png"
+ },
+ "Vel'Koz": {
+  "jp": "ヴェル＝コズ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Velkoz.png"
+ },
+ "Vi": {
+  "jp": "ヴァイ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vi.png"
+ },
+ "Viego": {
+  "jp": "ヴィエゴ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Viego.png"
+ },
+ "Vladimir": {
+  "jp": "ブラッドミア",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Vladimir.png"
+ },
+ "Wukong": {
+  "jp": "ウーコン",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/MonkeyKing.png"
+ },
+ "Xayah": {
+  "jp": "ザヤ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Xayah.png"
+ },
+ "Yasuo": {
+  "jp": "ヤスオ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yasuo.png"
+ },
+ "Yone": {
+  "jp": "ヨネ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yone.png"
+ },
+ "Yorick": {
+  "jp": "ヨリック",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yorick.png"
+ },
+ "Yuumi": {
+  "jp": "ユーミ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yuumi.png"
+ },
+ "Zac": {
+  "jp": "ザック",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zac.png"
+ },
+ "Zeri": {
+  "jp": "ゼリ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Zeri.png"
+ },
+ "Ziggs": {
+  "jp": "ジグス",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Ziggs.png"
+ },
+ "Nunu & Willump": {
+  "jp": "ヌヌ＆ウィルンプ",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Nunu.png"
+ },
+ "Renata Glasc": {
+  "jp": "レナータ・グラスク",
+  "icon": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Renata.png"
+ },
+ "Baron Nashor": {
+  "jp": "バロン・ナッシャー",
+  "icon": ""
+ },
+ "Alune": {
+  "jp": "アルネ",
+  "icon": ""
+ },
+ "Smeech": {
+  "jp": "スミーチ",
+  "icon": ""
+ }
+}
