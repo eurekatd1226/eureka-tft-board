@@ -2,7 +2,7 @@
 $ErrorActionPreference = "Stop"
 Set-Location "C:\Users\drift\tools\eureka-tft-board"
 python generate_board.py board-data.json index.html
-git add index.html board-data.json generate_board.py champions.json update.ps1
+git add index.html board-data.json generate_board.py champions.json icons.json icons update.ps1
 $diff = git status --porcelain
 if ($diff) {
   git commit -m "Update TFT board"

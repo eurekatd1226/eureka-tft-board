@@ -16,6 +16,32 @@ TODAY = datetime.now(JST).date()
 
 data = json.load(open(SRC, encoding="utf-8"))
 CHAMPS = json.load(open("champions.json", encoding="utf-8"))
+try:
+    ICONS = json.load(open("icons.json", encoding="utf-8"))
+except Exception:
+    ICONS = {"champions": {}, "sources": {}}
+CH_ICONS = ICONS.get("champions") or {}
+SRC_ICONS = ICONS.get("sources") or {}
+
+# Extract board icons as files so the page stays light and icons cache.
+import base64, os
+def _slug(s):
+    return re.sub(r"[^A-Za-z0-9]+", "-", str(s)).strip("-").lower()
+def _extract(mapping, subdir):
+    out = {}
+    d = os.path.join(os.path.dirname(os.path.abspath(OUT)), "icons", subdir)
+    os.makedirs(d, exist_ok=True)
+    for k, uri in mapping.items():
+        if not isinstance(uri, str) or not uri.startswith("data:"):
+            continue
+        b64 = uri.split(",", 1)[-1]
+        fn = _slug(k) + ".webp"
+        with open(os.path.join(d, fn), "wb") as f:
+            f.write(base64.b64decode(b64))
+        out[k] = f"icons/{subdir}/{fn}"
+    return out
+CH_ICON_FILES = _extract(CH_ICONS, "champions")
+SRC_ICON_FILES = _extract(SRC_ICONS, "sources")
 cards = [c for c in data.get("cards", [])]
 stats = data.get("stats", [])
 meta = data.get("meta") or {}
@@ -37,7 +63,7 @@ def jp(name):
     return (CHAMPS.get(name) or {}).get("jp") or name
 
 def icon_url(name):
-    return (CHAMPS.get(name) or {}).get("icon") or ""
+    return CH_ICON_FILES.get(name) or (CHAMPS.get(name) or {}).get("icon") or ""
 
 def champ_icon(name, size, round_=False, ring=False):
     u = icon_url(name)
@@ -52,6 +78,12 @@ def champ_with_name(name, size):
 
 def source_tile(label, size):
     return f'<span class="stile" style="width:{size}px;height:{size}px">{esc(str(label)[:2])}</span>'
+
+def source_icon(key_or_label, size, label=""):
+    u = SRC_ICON_FILES.get(key_or_label or "") or SRC_ICON_FILES.get(label or "")
+    if u:
+        return f'<img class="sicon" style="width:{size}px;height:{size}px" src="{esc(u)}" alt="{esc(label or key_or_label)}" loading="lazy">'
+    return source_tile(label or key_or_label, size)
 
 def parse_dates(text):
     return [(int(a), int(b)) for a, b in re.findall(r"(\d{1,2})/(\d{1,2})", str(text or ""))]
@@ -167,7 +199,7 @@ def site_row(s):
     if s.get("top4Rate") is not None: nums.append(f'上位4位 {s["top4Rate"]}%')
     if s.get("winRate") is not None: nums.append(f'勝率 {s["winRate"]}%')
     if s.get("pickRate") is not None: nums.append(f'使用 {s["pickRate"]}%')
-    return f'''<div class="siterow"><div class="siteleft">{source_tile(s.get("sourceLabel"), 22)}<strong>{esc(s.get("sourceLabel"))}</strong><span>{esc(jp_comp_name(s))}</span>{date_badge(s.get("scopeLabel"))}
+    return f'''<div class="siterow"><div class="siteleft">{source_icon(s.get("sourceLabel"), 22)}<strong>{esc(s.get("sourceLabel"))}</strong><span>{esc(jp_comp_name(s))}</span>{date_badge(s.get("scopeLabel"))}
 <div class="dim12">対象: {esc(s.get("scopeLabel"))}　{"　".join(nums)}</div><div>{link}</div>{f'<div class="dim12">{esc(note)}</div>' if note else ""}</div>
 <div class="siteavg"><span class="avg">{(s.get("avgPlace") or 0):.2f}</span><span class="dim10">平均順位</span></div></div>'''
 
@@ -181,7 +213,7 @@ if mobile:
         mrows += f'''<div class="comprow"><button class="comphead" type="button"><span class="icons">{icons}</span><span class="compname">{esc(jp_comp_name(s))}</span>{date_badge(s.get("scopeLabel"))}<span class="avg">{(s.get("avgPlace") or 0):.2f}</span><span class="chev">▾</span></button>
 <div class="compdetail">{site_row(s)}</div></div>'''
     mobile_html = f'''<h3 class="mobilehead">モバイル版の参考値（PC版とは比較しない）</h3>
-<div class="mobilebox"><div class="mobilemeta">{source_tile("Data TFT", 28)}<strong>Data TFT</strong><span class="goldpill">モバイル版（Golden Spatula）の参考値</span></div>{mrows}</div>'''
+<div class="mobilebox"><div class="mobilemeta">{source_icon("Data TFT", 28)}<strong>Data TFT</strong><span class="goldpill">モバイル版（Golden Spatula）の参考値</span></div>{mrows}</div>'''
 
 # ---------- next patch ----------
 def np_entry(e):
@@ -280,7 +312,7 @@ def card_html(c):
                   " " + " ".join(c.get("champions") or []) + " " +
                   " ".join(jp(n) for n in (c.get("champions") or []))).lower())
     return f'''<article class="infocard{" dimcard" if grp != "recent" else ""}" data-cat="{esc(cat)}" data-patch="{esc(patch)}" data-group="{grp}" data-search="{search}">
-<button class="cardhead" type="button">{source_tile(c.get("sourceLabel"), 40)}
+<button class="cardhead" type="button">{source_icon(c.get("sourceKey"), 40, c.get("sourceLabel"))}
 <span class="cardmain"><span class="metarow"><span style="color:{ccolor}">● {esc(cname)}</span>{date_badge(c.get("dateLabel"), is_confirm_only(c), "投稿 ")}{ppill}{conf}{mob}</span>
 <span class="cardtitle">{esc(c.get("title"))}</span>
 <span class="cardfoot"><span class="champrow">{champs}</span><span class="srcpill">出典 ↗</span></span></span><span class="chev">▾</span></button>
@@ -332,7 +364,7 @@ SOURCES = [("NAトッププロ", ["Frodan", "Dishsoap", "Robin", "Kiyoon", "Wasi
            ("日本語解説", ["Scilla"])]
 sources_html = "".join(
     f'<div class="srcgroup"><span class="srcgname">{esc(g)}</span><span class="srcitems">' +
-    "".join(f'<span class="srcitem">{source_tile(n, 44)}<span class="dim10">{esc(n)}</span></span>' for n in items) +
+    "".join(f'<span class="srcitem">{source_icon(n, 44)}<span class="dim10">{esc(n)}</span></span>' for n in items) +
     "</span></div>" for g, items in SOURCES)
 
 page = f'''<!DOCTYPE html>
@@ -367,6 +399,7 @@ h1{{font-size:24px;font-weight:900;margin:2px 0 6px}}h2{{font-size:18px;font-wei
 .traits{{color:var(--cyan);font-weight:700;font-size:12px;margin:6px 0}}
 .siterow{{display:flex;justify-content:space-between;gap:10px;border-top:1px solid var(--border);padding:8px 0}}
 .siteleft{{display:flex;flex-direction:column;gap:2px}}.siteavg{{display:flex;flex-direction:column;align-items:flex-end}}
+.sicon{{border-radius:50%;object-fit:cover;flex:none}}
 .stile{{display:inline-flex;align-items:center;justify-content:center;background:var(--surface2);color:var(--accent);font-weight:900;border-radius:50%;font-size:11px;flex:none}}
 .mobilehead{{color:var(--gold);font-size:15px;margin:18px 0 8px}}
 .mobilebox{{border:1.5px dashed var(--gold);border-radius:14px;padding:12px;background:var(--surface)}}
