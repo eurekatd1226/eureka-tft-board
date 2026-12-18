@@ -1,6 +1,225 @@
 {
  "cards": [
   {
+   "body": "ハイパーポップで1位を狙う完成時の強さ寄りの形として、ティーモを2体運用する提案が出た。\n・ハイパーポップの完成時の強さ狙いとして**ティーモ2体**運用が挙げられている\n※タイトル確認まで。PC版かモバイル版かは未確定で、盤面の詳細は動画内の解説による",
+   "category": "cn",
+   "champions": [
+    "Teemo"
+   ],
+   "confidence": "タイトル確認まで・版未確定",
+   "createdAt": "2026-12-18T08:50:01.657Z",
+   "dateLabel": "12/17",
+   "id": 143,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "bilibili",
+   "sourceLabel": "河灵讲棋（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hans/video/BV1XVmfzsE4P/",
+   "title": "河灵讲棋：ハイパーポップで完成時の強さを狙うならティーモ2体運用"
+  },
+  {
+   "body": "モバイル版で、Pentakillとビーチポップを軸に2構成を随時切り替える形が解説された。レベル8で4コスト6体を同時に3★狙いにし、誰にも取られていないものを追う進め方とされる。\n・Pentakill＋ビーチポップを軸に2構成を切り替える\n・レベル8で4コスト6体を同時に3★狙いにする\n・競合していないチャンピオンを追う判断が柱になる\n※モバイル版Golden Spatulaの情報で、PC版と仕様が少し違う",
+   "category": "cn",
+   "champions": [],
+   "confidence": "モバイル版・概要文まで確認",
+   "createdAt": "2026-12-18T08:50:01.638Z",
+   "dateLabel": "12/17",
+   "id": 142,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "bilibili",
+   "sourceLabel": "心悦俱乐部-小轩（Bilibili・モバイル版）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hans/video/BV17emXz2EtD/",
+   "title": "心悦俱乐部-小轩（モバイル版）：Pentakill＋ビーチポップで2構成を切り替え、レベル8で4コスト6体の3★を狙う"
+  },
+  {
+   "body": "モバイル版でクラシック9-5（レベル9で5コスト主軸）ツイステッド・フェイトが解説された。19.2で強化された4体が軸になり、ブラッドミアの全体攻撃を回す形とされる。\n・ヌヌ＆ウィルンプ、ムンド、スレッシュ、ツイステッド・フェイトの4体が強化された\n・**ブラッドミア2★**の全体攻撃**640ダメージ**を回す形が紹介されている\n・レベル9で5コストを主軸に組み替える\n※モバイル版Golden Spatulaの情報で、PC版と仕様が少し違う",
+   "category": "cn",
+   "champions": [
+    "Twisted Fate",
+    "Vladimir"
+   ],
+   "confidence": "モバイル版・概要文まで確認",
+   "createdAt": "2026-12-18T08:50:01.619Z",
+   "dateLabel": "12/17",
+   "id": 141,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "bilibili",
+   "sourceLabel": "心悦俱乐部-小轩（Bilibili・モバイル版）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hans/video/BV1qimXzLELH/",
+   "title": "心悦俱乐部-小轩（モバイル版）：クラシック9-5 ツイステッド・フェイト、強化された4体が軸"
+  },
+  {
+   "body": "モバイル版Golden Spatulaで、最上位ティアの2構成としてジャズ アーリとゼリ＋ケイルが挙げられた。\n・ジャズ **アーリ**が最上位ティアに入る\n・ゼリ＋ケイルの組み合わせが最上位ティアに入る\n※モバイル版Golden Spatulaの情報で、PC版と仕様が少し違う。タイトル確認まで",
+   "category": "cn",
+   "champions": [
+    "Ahri",
+    "Zeri",
+    "Kayle"
+   ],
+   "confidence": "モバイル版・タイトル確認まで",
+   "createdAt": "2026-12-18T08:50:01.605Z",
+   "dateLabel": "12/18",
+   "id": 140,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "bilibili",
+   "sourceLabel": "不吃锅烙（Bilibili・モバイル版）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hans/video/BV1cuUtzDEmG/",
+   "title": "不吃锅烙（モバイル版）：最上位ティア2構成はジャズ アーリとゼリ＋ケイル"
+  },
+  {
+   "body": "モバイル版Golden Spatulaの第3週構成ランキングが出て、アフェリオスとヤスオのキャリー構筑2種が新たに追加された。\n・アフェリオスのキャリー構筑が追加された\n・**ヤスオ**のキャリー構筑が追加された\n※モバイル版Golden Spatulaの情報で、PC版と仕様が少し違う。タイトル確認まで",
+   "category": "cn",
+   "champions": [
+    "Aphelios",
+    "Yasuo"
+   ],
+   "confidence": "モバイル版・タイトル確認まで",
+   "createdAt": "2026-12-18T08:50:01.578Z",
+   "dateLabel": "12/18",
+   "id": 139,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "bilibili",
+   "sourceLabel": "洛城烟雨楼（Bilibili・モバイル版）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hans/video/BV1HaUhzaEkE/",
+   "title": "洛城烟雨楼（モバイル版）：第3週ランキングでアフェリオスとヤスオのキャリー構筑を追加"
+  },
+  {
+   "body": "Honglianの実戦で、オーグメントとハイパーポップ5を組み合わせた低コストリロール構成が1位を取った。\n・ハイパーポップ5を軸にした低コストリロール構成である\n・オーグメントと組み合わせる形で1位を取った実戦として紹介されている\n※タイトル確認まで。オーグメントの日本語クライアント名と盤面の詳細は未確認",
+   "category": "cn",
+   "champions": [],
+   "confidence": "タイトル確認まで",
+   "createdAt": "2026-12-18T08:50:01.565Z",
+   "dateLabel": "12/17",
+   "id": 138,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "bilibili",
+   "sourceLabel": "云顶魔术师黄莲（Honglian実戦・Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hans/video/BV1SimZzDERM/",
+   "title": "Honglian実戦：ハイパーポップ5の低コストリロールで1位、オーグメントと組み合わせる形"
+  },
+  {
+   "body": "Pentakillとコレオグラファーを重ね、モルデカイザーを武器で殴る主軸にする構成の動画が出た。\n・Pentakillとコレオグラファーを組み合わせる\n・主軸は**モルデカイザー**で、武器で殴る形として紹介されている\n※タイトル確認まで。盤面と装備の詳細は動画内の解説による",
+   "category": "cn",
+   "champions": [
+    "Mordekaiser"
+   ],
+   "confidence": "タイトル確認まで",
+   "createdAt": "2026-12-18T08:50:01.537Z",
+   "dateLabel": "12/18",
+   "id": 137,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "bilibili",
+   "sourceLabel": "手刃猫咪（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hans/video/BV1geU8zGEUC/",
+   "title": "手刃猫咪：Pentakill＋コレオグラファーのモルデカイザー、武器で殴る主軸型"
+  },
+  {
+   "body": "グォ・フォン シャヤの上位者構筑4種をまとめた動画が出た。グォ・フォン2にジャズを重ねる型と、グォ・フォン4の9-5（レベル9で5コスト主軸）型が柱になる。\n・グォ・フォン2＋ジャズの型が含まれる\n・グォ・フォン4の9-5型が含まれる\n・全4種の上位者構筑として紹介されている\n※タイトル確認まで。各構筑の盤面詳細は動画内の解説による",
+   "category": "cn",
+   "champions": [
+    "Xayah"
+   ],
+   "confidence": "タイトル確認まで",
+   "createdAt": "2026-12-18T08:50:01.523Z",
+   "dateLabel": "12/18",
+   "id": 136,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "bilibili",
+   "sourceLabel": "手刃猫咪（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hans/video/BV1YuUhz7ERH/",
+   "title": "手刃猫咪：グォ・フォン シャヤの上位者構筑4種、グォ・フォン2＋ジャズからグォ・フォン4の9-5まで"
+  },
+  {
+   "body": "マナ30でスキル使用時に攻撃速度+15という共通点があるのに、カイ＝サとジャックスで装備の答えが分かれる理由を説く装備理論の動画が出た。\n・カイ＝サとジャックスはどちらもマナ30で、スキルで攻撃速度+15を得る\n・カイ＝サの答えは**グインソー・レイジブレード**とされる\n・ジャックスの答えは**ショウジンの矛**とされる\n※タイトル確認まで。分かれ目の詳細な理由は動画内の解説による",
+   "category": "cn",
+   "champions": [
+    "Kai'Sa",
+    "Jax"
+   ],
+   "confidence": "タイトル確認まで",
+   "createdAt": "2026-12-18T08:50:01.499Z",
+   "dateLabel": "12/18",
+   "id": 135,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "bilibili",
+   "sourceLabel": "手刃猫咪（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hans/video/BV14mUaz3ECf/",
+   "title": "手刃猫咪：マナ30でスキル攻撃速度+15でもカイ＝サはグインソー、ジャックスはショウジンになる理由"
+  },
+  {
+   "body": "19.2で完成時の強さが最も高い運営構成としてIonic Spark 9-5（レベル9で5コスト主軸）の全手順が解説された。グウェンの配置は全員で囲む円陣が正解ではなく、軽減範囲に合わせた平坦配置が示されている。\n・開局はグインソーを持ったユナラで連勝を強く結びつける\n・3-2前に**アニー2★**に装備を持たせてティバーズをアンロックし、3-5でIonic Spark7を開ける\n・グウェンの円陣配置は1マス**10%**のダメージ軽減範囲に合わせる形で、平坦配置2種が紹介された\n・レベル9ではIonic Spark5にミス・フォーチュンを外付けし、金とシーフグローブを生成させる\n・レルは単体で置き、K'サンテからレオナ／ムンドへ移行する完成形2種が示された",
+   "category": "cn",
+   "champions": [
+    "Yunara",
+    "Annie",
+    "Gwen",
+    "Miss Fortune"
+   ],
+   "confidence": "概要文まで確認",
+   "createdAt": "2026-12-18T08:50:01.478Z",
+   "dateLabel": "12/17",
+   "id": 134,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "bilibili",
+   "sourceLabel": "华曦竞界（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hans/video/BV1wKmdzYEm2/",
+   "title": "华曦竞界：Ionic Spark 9-5の全手順、グウェンの円陣配置の誤解を正す（19.2で完成時の強さ最高）"
+  },
+  {
+   "body": "K/DA Cupに続くTPCの日程が公式まとめ記事で公開された。各カップの賞金総額は**$30K**で、中国代表は後日決定とされる。\n・True Damage Cupは2027年**1/22–24**に開催される\n・Ionic Spark Cupは2027年**2/19–21**に開催される\n・各カップの賞金総額は$30K\n・中国（CN）代表は未定で後日決定される\n・K/DA CupのAPAC開始は19:00 JSTで、Day1は32名・6試合で上位24名が通過する",
+   "category": "event",
+   "champions": [],
+   "confidence": null,
+   "createdAt": "2026-12-18T08:50:01.464Z",
+   "dateLabel": "12/18",
+   "id": 133,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "competetft",
+   "sourceLabel": "@CompeteTFT公式まとめ記事",
+   "sourceUrl": "https://x.com/CompeteTFT/status/2133593080410362141",
+   "title": "TPC今後の日程が公式公開：True Damage Cupは1/22–24、Ionic Spark Cupは2/19–21"
+  },
+  {
+   "body": "公式19.2ノートに12/18追記が入り、アニーとジャックスの弱体化数値が確定した。大会TPCは準備期間を尊重して弱体化なしの19.2で実施され、バグ修正だけが適用される。\n・**アニー**のシールドは325/375/525から**300/350/475**へ下がる\n・**ジャックス**の強化攻撃ダメージは200/300/480から**190/285/450**へ下がる\n・アニーはアッシュ／ルルーとのリロール編成で最も過剰に耐えており、超タンク／ドレインタンクが環境を狭めることが理由とされる\n・TPC（K/DA Cupを含む）はバランス変更なしで実施し、バグ修正のみ適用すると@esportslawが明言した\n・ロックがユーミ／ドレイヴンと戦う場面のサーバークラッシュと、ダブルアップで不可視のビーチポップ楽器小道具が出る不具合も修正済みとして記載された\n※適用は12/19予定で、適用時刻は未発表。ランク戦の数値に弱体化が反映されるのは適用後になる",
+   "category": "patch",
+   "champions": [
+    "Annie",
+    "Jax"
+   ],
+   "confidence": null,
+   "createdAt": "2026-12-18T08:50:01.415Z",
+   "dateLabel": "12/18",
+   "id": 132,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "sourceKey": "riot,tft",
+   "sourceLabel": "Riot公式19.2パッチノート・@TFT公式・@esportslaw",
+   "sourceUrl": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-2/",
+   "title": "19.2小規模パッチ詳細：アニーとジャックスの弱体化数値が確定、大会TPCは弱体化なしで実施"
+  },
+  {
    "body": "オーグメント「チートコード」をシルバー・ゴールド・プリズマティックのレアリティ別に評価する動画です。Set 19のオーグメント評価シリーズの1回です。\n・ 19.2ではチートコード自体に「序盤が少し楽になる代わりに、後半のゴールドが減る」という調整が入っています\n※ 12/15の投稿で、評価は19.2の調整前の前提です。レアリティごとの結論は動画内のみで確認できていません。\n元動画: https://www.bilibili.com/zh-Hans/video/BV1W3UuzqEcG/",
    "category": "cn",
    "champions": [],
@@ -2222,9 +2441,9 @@
   }
  ],
  "meta": {
-  "last_check": "2026/12/18 11:57:57 JST",
-  "next_patch": "{\"version\":\"19.3\",\"scheduleJst\":\"1/6（水）リリース見込み・時刻未発表\",\"scheduleNote\":\"公式19.2ノートに「次回パッチは1月6日まで行わない」と記載。公式スケジュール表は19.2（12/15）までで19.3の日付は未掲載。TFTips表示の公開日は2027-01-07\",\"scheduleUrl\":\"https://support.riotgames.com/en-us/tft/events/patch-schedule-teamfight-tactics\",\"contentsLabel\":\"12/18確認\",\"contentsNote\":\"PBE暫定情報で正式リリース時に変わる可能性がある。スター パワーのリワークは19.3復帰が計画されているが、PBE差分にはまだ出ていない\",\"sourceLabel\":\"TFTips\",\"sourceUrl\":\"https://tftips.app/patches/19.3\",\"categories\":[{\"label\":\"チャンピオン\",\"count\":2,\"groups\":[{\"label\":\"強化\",\"entries\":[{\"name\":\"ロック\",\"champion\":\"Locke\",\"change\":\"発動効果に体力回復100/100/600を追加（変更前は回復なし）。通常攻撃の追加魔法ダメージ50/75/500、魂の釘15/22/400、テレポート125/185/2500、マーク1つにつき与ダメージ＋15%は不変\"}]},{\"label\":\"調整\",\"entries\":[{\"name\":\"カーサス\",\"champion\":\"Karthus\",\"change\":\"対象をキルしたときの再発動効果70%→70%（最低40%）。ダメージ440/660/1000は不変\"}]}]},{\"label\":\"特性\",\"count\":0,\"groups\":[]},{\"label\":\"アイテム\",\"count\":0,\"groups\":[]},{\"label\":\"オーグメント\",\"count\":0,\"groups\":[]},{\"label\":\"遭遇\",\"count\":0,\"groups\":[]}]}",
-  "patch_status": "19.2 適用済み・小規模バランスパッチ適用待ち",
+  "last_check": "2026/12/18 17:50:01 JST",
+  "next_patch": "{\"version\":\"19.3\",\"scheduleJst\":\"1/7（木）リリース予定・時刻未発表\",\"scheduleNote\":\"公式予定日 1/6（太平洋時間）。19.2公式ノートで次回パッチは1/6と明記されている\",\"scheduleUrl\":\"https://support.riotgames.com/en-us/tft/events/patch-schedule-teamfight-tactics\",\"contentsLabel\":\"12/18確認\",\"contentsNote\":\"PBE暫定情報で正式リリース時に変わる可能性がある。スター パワーは19.3でリワークて復帰と公式ノートに記載があるが、PBEの数値はまだ出ていない\",\"sourceLabel\":\"TFTips 19.3 PBEページ\",\"sourceUrl\":\"https://tftips.app/patches/19.3\",\"categories\":[{\"label\":\"チャンピオン\",\"count\":2,\"groups\":[{\"label\":\"強化\",\"entries\":[{\"name\":\"ロック\",\"champion\":\"Locke\",\"change\":\"スキル発動時に体力を100/100/600回復する効果が追加（変更前は回復なし）\"}]},{\"label\":\"調整\",\"entries\":[{\"name\":\"カーサス\",\"champion\":\"Karthus\",\"change\":\"対象をキルすると70%の効果で再発動し、最低40%が付く（変更前は最低保証なし）\"}]}]},{\"label\":\"特性\",\"count\":0,\"groups\":[]},{\"label\":\"アイテム\",\"count\":0,\"groups\":[]},{\"label\":\"オーグメント\",\"count\":0,\"groups\":[]},{\"label\":\"遭遇\",\"count\":0,\"groups\":[]}]}",
+  "patch_status": "19.2 適用済み・小規模バランス適用待ち（12/19予定）",
   "stats_note": "12/18昼の更新では3サイトとも上位の顔ぶれは朝とほぼ同じで、平均順位の変動は最大0.06だった。MetaTFTはキヤナ4.06・ジャックス4.13、Codexはシャヤ4.03・ジャックス4.12・キヤナ4.18、OP.GGはモルデカイザー／メル3.98が最上位を維持した。キヤナ・ジャックス・シャヤ・アッシュ・モルデカイザー系が上位という大枠は3サイトで一致する。シャヤはCodexで最上位だがOP.GGでは4.62と評価が分かれる（OP.GGは未完成の試合も目指した構成に数える分類）。アニーとジャックスの弱体化はまだ適用前で、今回の数値は弱体化前の環境を映している。"
  },
  "nextPatch": {
@@ -2236,7 +2455,7 @@
       "entries": [
        {
         "champion": "Locke",
-        "change": "発動効果に体力回復100/100/600を追加（変更前は回復なし）。通常攻撃の追加魔法ダメージ50/75/500、魂の釘15/22/400、テレポート125/185/2500、マーク1つにつき与ダメージ＋15%は不変",
+        "change": "スキル発動時に体力を100/100/600回復する効果が追加（変更前は回復なし）",
         "name": "ロック"
        }
       ],
@@ -2246,7 +2465,7 @@
       "entries": [
        {
         "champion": "Karthus",
-        "change": "対象をキルしたときの再発動効果70%→70%（最低40%）。ダメージ440/660/1000は不変",
+        "change": "対象をキルすると70%の効果で再発動し、最低40%が付く（変更前は最低保証なし）",
         "name": "カーサス"
        }
       ],
@@ -2277,11 +2496,11 @@
    }
   ],
   "contentsLabel": "12/18確認",
-  "contentsNote": "PBE暫定情報で正式リリース時に変わる可能性がある。スター パワーのリワークは19.3復帰が計画されているが、PBE差分にはまだ出ていない",
-  "scheduleJst": "1/6（水）リリース見込み・時刻未発表",
-  "scheduleNote": "公式19.2ノートに「次回パッチは1月6日まで行わない」と記載。公式スケジュール表は19.2（12/15）までで19.3の日付は未掲載。TFTips表示の公開日は2027-01-07",
+  "contentsNote": "PBE暫定情報で正式リリース時に変わる可能性がある。スター パワーは19.3でリワークて復帰と公式ノートに記載があるが、PBEの数値はまだ出ていない",
+  "scheduleJst": "1/7（木）リリース予定・時刻未発表",
+  "scheduleNote": "公式予定日 1/6（太平洋時間）。19.2公式ノートで次回パッチは1/6と明記されている",
   "scheduleUrl": "https://support.riotgames.com/en-us/tft/events/patch-schedule-teamfight-tactics",
-  "sourceLabel": "TFTips",
+  "sourceLabel": "TFTips 19.3 PBEページ",
   "sourceUrl": "https://tftips.app/patches/19.3",
   "version": "19.3"
  },
@@ -3397,8 +3616,8 @@
   }
  ],
  "status": {
-  "asOf": "2026-12-18T02:57:57.319Z",
-  "attemptedAt": "2026-12-18T02:30:30.575Z",
+  "asOf": "2026-12-18T08:50:01.736Z",
+  "attemptedAt": "2026-12-18T08:30:30.838Z",
   "error": null,
   "items": {},
   "key": "upstream",
