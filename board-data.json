@@ -1,6 +1,162 @@
 {
  "cards": [
   {
+   "body": "モバイル版の参考値として、12/21確認の梯度ではPentakillが新たにSティアへ入り、アッシュリロールとソナ17と並んだ。PC版とは仕様が違うため、数字はモバイル版の参考値として読む。\n・Sティアはアッシュリロール（平均**4.20**）、Pentakill（**4.27**）、ソナ17（**3.84**）の3構成になる\n・ソナ17は1位率40.9%と高いが、出場率は0.16で標本が小さい\n・Aティアはボディーガード6（4.32）で、Bティアにジャズ ケイル（4.49）とIonic Spark（4.41）が入る\n※モバイル版（Golden Spatula）の参考値で、PC版の統計と比較しない。ページ内に更新日時の表示はなく、12/21確認時点の梯度である。",
+   "category": "stats",
+   "champions": [
+    "Ashe",
+    "Sona"
+   ],
+   "confidence": "モバイル版の参考値。ページ内に更新日時の表示なし（12/21確認）",
+   "createdAt": "2026-12-21T14:48:22.240Z",
+   "dateLabel": "12/21",
+   "id": 246,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "platform": "mobile",
+   "sourceKey": "datatft",
+   "sourceLabel": "Data TFT（モバイル版・Golden Spatula）",
+   "sourceUrl": "https://www.dataj.cc/comp",
+   "title": "Data TFT（モバイル版）：12/21梯度でPentakillがSティア入り、アッシュリロールとソナ17もS"
+  },
+  {
+   "body": "レオーナを3★まで重ね、複製系のアイテムでさらに増やす形で1位を取った一戦である。主坦のレオーナが火力面でも目立つ形になる。\n・レオーナ3★が完成し、複製系アイテムで枚数を増やす\n・主坦でありながら与えるダメージも高い点が取り上げられている\n・本局の順位は概要欄で1位と明記されている\n※タイトルと概要欄の確認まで。複製系アイテムの正式名は確認できていない。",
+   "category": "cn",
+   "champions": [
+    "Leona"
+   ],
+   "confidence": "タイトルと概要欄の確認まで。複製系アイテムの正式名は未確認",
+   "createdAt": "2026-12-21T14:48:22.227Z",
+   "dateLabel": "12/21",
+   "id": 245,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "platform": "pc",
+   "sourceKey": "bilibili",
+   "sourceLabel": "Huanmie（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/video/BV1BsURzsEYh?spm_id_from=333.788.videopod.sections",
+   "title": "Huanmie実戦：3★レオーナ、複製アイテムで増やして火力も高い形で1位"
+  },
+  {
+   "body": "イラオイを中心に金策が大きく回る形で、偵察を省いて回して1位を取った一戦である。\n・イラオイが金策の核になり、ゴールドの回収量が跳ね上がる\n・偵察なしで回せる形として取り上げられている\n・本局の順位は概要欄で1位と明記されている\n※タイトルと概要欄の確認まで。金策の組み合わせの詳細は確認できていない。",
+   "category": "cn",
+   "champions": [
+    "Illaoi"
+   ],
+   "confidence": "タイトルと概要欄の確認まで。金策の組み合わせは未確認",
+   "createdAt": "2026-12-21T14:48:22.215Z",
+   "dateLabel": "12/20",
+   "id": 244,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "platform": "pc",
+   "sourceKey": "bilibili",
+   "sourceLabel": "Huanmie（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/video/BV1uaUjzKEm7?spm_id_from=333.788.videopod.sections",
+   "title": "Huanmie実戦：イラオイの金策が爆発する形、偵察なしで回して1位"
+  },
+  {
+   "body": "ボディーガード6の前衛にレナータとナサスを置き、レナータにK/DAの紋章とレディアント アークエンジェルスタッフを持たせて1位を取った一戦である。\n・前衛はボディーガード6で固め、ナサスが主坦になる\n・レナータはK/DAの紋章で特性を足し、レディアント アークエンジェルスタッフで戦闘中に魔力を伸ばす\n・本局の順位は概要欄で1位と明記されている\n※タイトルと概要欄の確認までで、盤面の詳細は確認できていない。",
+   "category": "cn",
+   "champions": [
+    "Renata Glasc",
+    "Nasus"
+   ],
+   "confidence": "タイトルと概要欄の確認まで。盤面の詳細は未確認",
+   "createdAt": "2026-12-21T14:48:22.202Z",
+   "dateLabel": "12/18",
+   "id": 243,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "platform": "pc",
+   "sourceKey": "bilibili",
+   "sourceLabel": "Huanmie（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/video/BV1fJmZzhEj4?spm_id_from=333.788.videopod.sections",
+   "title": "Huanmie実戦：ボディーガード6 レナータ＆ナサス、レナータにK/DAの紋章＋レディアント アークエンジェルスタッフで1位"
+  },
+  {
+   "body": "スカットルの遭遇戦で、連敗を重ねる形から連勝へ転じて1位を取った一戦である。9連敗のあとに盤面を立て直す転換が要点になる。\n・序盤から中盤は**9連敗**まで落ちる形になる\n・連敗側の報酬と組んで、後半に連勝へ転じる\n・本局の順位は概要欄で1位と明記されている\n※タイトルと概要欄の確認まで。組んだオーグメントの日本語クライアント表記は確認できていない。",
+   "category": "cn",
+   "champions": [],
+   "confidence": "タイトルと概要欄の確認まで。オーグメント名の日本語表記は未確認",
+   "createdAt": "2026-12-21T14:48:22.188Z",
+   "dateLabel": "12/21",
+   "id": 242,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "platform": "pc",
+   "sourceKey": "bilibili",
+   "sourceLabel": "Honglian（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/video/BV1EYSczVEhV?spm_id_from=333.788.videopod.sections",
+   "title": "Honglian実戦：スカットル戦、9連敗から連勝へ転じて1位"
+  },
+  {
+   "body": "レベル9で5コストを主軸にするジャズ9-5で、スミーチにレディアント ステラックの篭手を持たせ、体力を高く保って卵を孵す形で2連勝の1位を取った。\n・スミーチの装備は**レディアント ステラックの篭手**が核になる\n・体力を高く保つことがスミーチの卵を孵す条件になる\n・本局の順位は概要欄で1位と明記されている\n※タイトルと概要欄の確認までで、盤面の詳細は確認できていない。",
+   "category": "cn",
+   "champions": [
+    "Smeech"
+   ],
+   "confidence": "タイトルと概要欄の確認まで。盤面の詳細は未確認",
+   "createdAt": "2026-12-21T14:48:22.172Z",
+   "dateLabel": "12/21",
+   "id": 241,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "platform": "pc",
+   "sourceKey": "bilibili",
+   "sourceLabel": "Honglian（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/video/BV1cMSwzJEhW?spm_id_from=333.788.videopod.sections",
+   "title": "Honglian実戦：ジャズ9-5、レディアント ステラックの篭手のスミーチで2連勝1位"
+  },
+  {
+   "body": "True Damageのスタックを500まで貯め、アカリにレディアント ハンド オブ ジャスティスを持たせて金策と回復を回し、劣勢から逆転して1位を取った一戦である。\n・核はTrue Damage **500スタック**で、アカリが主火力になる\n・レディアント ハンド オブ ジャスティスで攻撃しながら回復と金策を両立する形になる\n・本局の順位は概要欄で1位と明記されている\n※タイトルと概要欄の確認までで、盤面と立ち回りの詳細は確認できていない。",
+   "category": "cn",
+   "champions": [
+    "Akali"
+   ],
+   "confidence": "タイトルと概要欄の確認まで。盤面の詳細は未確認",
+   "createdAt": "2026-12-21T14:48:22.157Z",
+   "dateLabel": "12/21",
+   "id": 240,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2",
+   "platform": "pc",
+   "sourceKey": "bilibili",
+   "sourceLabel": "Honglian（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/video/BV1bTUfzpEDB/?spm_id_from=333.788.videopod.sections",
+   "title": "Honglian実戦：True Damage 500スタック、レディアント ハンド オブ ジャスティスのアカリで逆転1位"
+  },
+  {
+   "body": "19.2Bでジャックスとアニーが弱体化したあとも、同卓で競合しない独占リロールがまだ回せるかを、19.2B確定分の実戦データで検証している。散らかったアイテム素材と引けたチャンピオンで、3構成から選ぶ形になる。\n・ボディーガード ジャックスは弱体化後も独占できれば本命に残る\n・アニー＆アッシュのリロールは、アニーのシールド弱体化を受けた形で評価し直す\n・反逆者 イヴリン＆キヤナは主流から外れた形として取り上げる\n・後半の選択肢としてドレイヴン構成とヴェイン＆グレイブス構成も章立てに入る\n・集計は韓国・ベトナム・EUW・NAの上位1000位で、19.2B確定分**8,460戦**の最終盤面35,574件に基づく\n※概要欄とチャプターの確認までで、構成ごとの平均順位は確認できていない。中国サーバーの熱更新後の成績は今後観察と明記されている。",
+   "category": "cn",
+   "champions": [
+    "Jax",
+    "Annie",
+    "Ashe",
+    "Qiyana",
+    "Evelynn"
+   ],
+   "confidence": "概要欄とチャプター確認まで。構成ごとの平均順位は未確認",
+   "createdAt": "2026-12-21T14:48:22.124Z",
+   "dateLabel": "12/21",
+   "id": 239,
+   "isRead": false,
+   "isStarred": false,
+   "patchLabel": "19.2B",
+   "platform": "pc",
+   "sourceKey": "bilibili",
+   "sourceLabel": "云顶铲学家（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/video/BV1CnUfzCEdx/?spm_id_from=333.788.recommend_more_video.4",
+   "title": "云顶铲学家：19.2B熱更新後、ジャックスとアニーの弱体化でも独占リロールは回せるか、3構成の選び方"
+  },
+  {
    "body": "19.2でランクを上げやすい6構成を、序盤の入り方と4-2で回すか貯めるかの判断まで含めて解説している。\n・ビーチポップ アッシュはルルで開く形から入る\n・Ionic Spark 7ジンクスは、タンクアイテムを先に完成させてもアンロックに届く\n・ダンサー6ヴィエゴは3コスト3体の3★狙いが軸になる\n・ロック オーロラは4マスのブリンク配置が要点になる\n・ビーチポップ7グレイブスは海の紋章を誰に渡すかが分かれ目になる\n・クラシック6ジンは前衛を固めてからレベル9へ上げる\n※12/16投稿で、集計は19.2B前の12/12〜15のデータのため、19.2B後の強さは12/21の統計と合わせて見る。\n元動画: https://www.bilibili.com/zh-Hans/video/BV1DfUgzpERo/?spm_id_from=333.788.recommend_more_video.10",
    "category": "cn",
    "champions": [
@@ -4514,7 +4670,7 @@
   }
  ],
  "meta": {
-  "last_check": "2026/12/21 17:45:59 JST",
+  "last_check": "2026/12/21 23:48:22 JST",
   "next_patch": "{\"version\":\"19.3\",\"scheduleJst\":\"1/7（木）リリース予定・時刻未発表\",\"scheduleNote\":\"公式予定日 1/6（太平洋時間）。19.2公式ノートで次回パッチは1/6までなしと案内されている\",\"scheduleUrl\":null,\"contentsLabel\":\"12/21確認\",\"contentsNote\":\"PBE暫定情報で、正式リリース時に変わる可能性がある\",\"sourceLabel\":\"TFTips\",\"sourceUrl\":\"https://tftips.app/patches/19.3\",\"categories\":[{\"label\":\"チャンピオン\",\"count\":2,\"groups\":[{\"label\":\"強化\",\"entries\":[{\"name\":\"ロック\",\"champion\":\"Locke\",\"change\":\"発動効果に体力回復100/100/600を追加（従来は回復なし）\"}]},{\"label\":\"調整\",\"entries\":[{\"name\":\"カーサス\",\"champion\":\"Karthus\",\"change\":\"対象キル時の再発動は70%効果のまま、最低40%の下限を追加\"}]}]}]}",
   "patch_status": "19.2B 適用済み",
   "stats_note": "キヤナは3サイトとも上位で一致し、グォ・フォンはCodexで突出する一方OP.GGでは中位だった。クラシックはMetaTFT（Platinum以上）で1位だが、Diamond以上の2サイトでは4.37〜4.47の中位で、ランク帯による差が大きい。OP.GGのIonic Sparkジンクスは盤面が他2サイトと大きく違うため別構成として分けた。"
@@ -5362,8 +5518,8 @@
   }
  ],
  "status": {
-  "asOf": "2026-12-21T08:45:59.331Z",
-  "attemptedAt": "2026-12-21T08:30:30.569Z",
+  "asOf": "2026-12-21T14:48:22.289Z",
+  "attemptedAt": "2026-12-21T14:30:30.533Z",
   "error": null,
   "items": {},
   "key": "upstream",
