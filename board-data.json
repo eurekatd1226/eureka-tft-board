@@ -4905,7 +4905,7 @@
   }
  ],
  "meta": {
-  "last_check": "2026/12/22 5:38:56 JST",
+  "last_check": "2026/12/22 11:34:30 JST",
   "next_patch": "{\"version\":\"19.3\",\"scheduleJst\":\"1/7（木）リリース予定・時刻未発表\",\"scheduleNote\":\"公式予定日 1/6（太平洋時間）。19.2公式ノートで次回パッチは1/6までなしと案内されている\",\"scheduleUrl\":null,\"contentsLabel\":\"12/21確認\",\"contentsNote\":\"PBE暫定情報で、正式リリース時に変わる可能性がある\",\"sourceLabel\":\"TFTips\",\"sourceUrl\":\"https://tftips.app/patches/19.3\",\"categories\":[{\"label\":\"チャンピオン\",\"count\":2,\"groups\":[{\"label\":\"強化\",\"entries\":[{\"name\":\"ロック\",\"champion\":\"Locke\",\"change\":\"発動効果に体力回復100/100/600を追加（従来は回復なし）\"}]},{\"label\":\"調整\",\"entries\":[{\"name\":\"カーサス\",\"champion\":\"Karthus\",\"change\":\"対象キル時の再発動は70%効果のまま、最低40%の下限を追加\"}]}]}]}",
   "patch_status": "19.2B 適用済み",
   "stats_note": "キヤナが3サイトで上位一致し、OP.GG Diamondでは4.09の単独1位。クラシックとアッシュはPlatinum以上では上位だがDiamond以上では後退し、モルデカイザーが上昇。CodexのSはグォ・フォンとキヤナのまま。MetaTFTはPlatinum以上・直近3日の集計で、OP.GG・CodexのDiamond以上とは対象が違う。"
@@ -5851,8 +5851,8 @@
   }
  ],
  "status": {
-  "asOf": "2026-12-21T20:38:56.679Z",
-  "attemptedAt": "2026-12-21T20:30:30.616Z",
+  "asOf": "2026-12-22T02:34:30.748Z",
+  "attemptedAt": "2026-12-22T02:30:30.708Z",
   "error": null,
   "items": {},
   "key": "upstream",
