@@ -1,6 +1,93 @@
 {
  "cards": [
   {
+   "body": "NA上位帯の実戦とプロ選手の発言をもとに、競合の見分け方と構成を確定させる判断を分解する動画です。アーリが自分だけのときに独占へ寄せるかどうかの集計が中心です。\n・NA上位帯179卓の集計では、アーリ単独の卓が167卓あっても、ガレンやレオーナを取るプレイヤーがいました。\n・Dishsoap・title・Setsuko・Yeso・dpeiの発言と実戦を引用しています。\n・グインソー開始からカイ＝サ、ヴェイン、ツイステッド・フェイトへ分岐する判断も扱います。\n・データはNAマスター以上で、北京時間12/20 16時前24時間の3,987席と、19.2B適用初日の3,825席が対象です。\n※概要欄と章立てまでの確認です。一部の配置はTFT Academyを参考にしたと概要欄に明記されています。",
+   "category": "cn",
+   "champions": [
+    "Ahri",
+    "Garen",
+    "Leona",
+    "Kai'Sa",
+    "Vayne"
+   ],
+   "confidence": "概要欄・章立て確認まで",
+   "dateLabel": "12/21",
+   "id": 289,
+   "patchLabel": "19.2B",
+   "platform": "pc",
+   "sourceKey": "bilibili",
+   "sourceLabel": "童实野市海马社长（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hant/video/BV1GWSFzhEaR/",
+   "title": "童实野市海马社长：19.2Bの定陣判断、プロの実戦選択を低コストリロールから9-5まで分解"
+  },
+  {
+   "body": "グインソー レイジブレードを早めに作る判断そのもののリスクを扱う動画です。装備を確定させる前に、持てる構成と競合の有無を見直す材料になります。\n・題材は19.2Bの判断図で、グインソーを作った試合が下位に沈みやすいかどうかを問う形です。\n※タイトル確認までで、根拠の数値と結論は未確認です。版の明示も確認できていないため、モバイル版前提として扱います。",
+   "category": "cn",
+   "champions": [],
+   "confidence": "タイトル確認まで。数値・結論・版は未確認",
+   "dateLabel": "12/23",
+   "id": 288,
+   "patchLabel": "19.2B",
+   "platform": "mobile",
+   "sourceKey": "bilibili",
+   "sourceLabel": "手刃猫咪（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hant/video/BV1PPUDzWEst/",
+   "title": "手刃猫咪：19.2B判断図、グインソー レイジブレードは高リスク装備で作ると8位になりやすいか"
+  },
+  {
+   "body": "キヤナは3サイトとも最上位帯で一致しています。一方でアッシュとクラシックは、Platinum以上では上位でもDiamond以上では後退する構図が続いています。\n・OP.GG（Diamond以上・19.2b・12/27確認）は反逆者 キヤナが**平均4.06**で1位、モルデカイザーが4.09で2位です。\n・TFT Codex（Diamond以上・直近7日・12/27確認）のS級は2構成で、グォ・フォン ザヤが**4.11**、True Damage キヤナ＆イヴリンが4.15です。前回の4.08同士からどちらもわずかに悪化し、順序はザヤが上になりました。\n・MetaTFT（Platinum以上・直近3日・19.2b）はジャガーノート アッシュが**4.16**で1位のまま、クラシックが4.19、反逆者 キヤナが4.20です。\n・ザヤはCodex Diamond以上でS級でも、OP.GG Diamond以上では4.43と評価が分かれます。\n・アッシュはOP.GG Diamond以上で4.43、クラシックは4.50まで後退します。",
+   "category": "stats",
+   "champions": [
+    "Qiyana",
+    "Xayah",
+    "Ashe",
+    "Mordekaiser"
+   ],
+   "confidence": null,
+   "dateLabel": "12/27",
+   "id": 287,
+   "patchLabel": "19.2B",
+   "platform": "pc",
+   "sourceKey": "metatft,opgg,tftcodex",
+   "sourceLabel": "MetaTFT・OP.GG・TFT Codex",
+   "sourceUrl": "https://www.metatft.com/comps",
+   "title": "統計更新12/27朝：キヤナがOP.GG Diamond以上4.06で1位、Codexはザヤ4.11がキヤナ4.15を上回る"
+  },
+  {
+   "body": "中国PC版向けに、19.2Bの全オーグメントをシルバー・ゴールド・プリズマティックの3本の動画で評級したものが出ました。オーグメント選択の当たり外れを引く材料になります。\n・シルバー**89件**、ゴールド**138件**、プリズマティック**82件**を全件評価しています。\n・Ruinerと之忧参上の共同評級で、詳細はDataTFT公式サイトへ誘導されています。\n・これはモバイル版ではなく、中国PC版向けの発信です。\n※タイトルと概要欄までの確認で、各オーグメントの評級の中身は未確認です。",
+   "category": "cn",
+   "champions": [],
+   "confidence": "タイトル・概要欄確認まで。評級の中身は未確認",
+   "dateLabel": "12/26",
+   "id": 286,
+   "patchLabel": "19.2B",
+   "platform": "pc",
+   "sourceKey": "datatft",
+   "sourceLabel": "DataTFT（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hant/video/BV1N4SjzYEVf/",
+   "title": "DataTFT：19.2Bオーグメント評級が公開、シルバー89件・ゴールド138件・プリズマティック82件（PC版）"
+  },
+  {
+   "body": "韓国サーバー上位のヴェイン使いの戦績をもとに、グレイブス入りの形とトリックショット4の形の2構成を、解放の段取りからレベル9の配置まで通して解説する動画です。ヴェインを軸にするときの回し方の基準として使えます。\n・対象プレイヤーは韓国サーバー10位（12/26夜時点でチャレンジャー1292点）で、ヴェイン61試合で**48回上位4位**、うち1位7回、合計+747点です。\n・内訳はグレイブス入りヴェインが57試合で+653点、トリックショット4の形が4試合で+94点です。後者は試合数が少ないため、変陣の参考として扱われています。\n・レベル7でヴェインとザックの解放を両方そろえる手順と、レベル8でどこまで回すかの判断を扱います。\n・パイク解放に必要な**85ゴールド**の計算と、パイクなしでトリックショット4へ転じる条件も扱います。\n・ツイステッド・フェイトが先に来た場合の入れ替えと、レベル9の配置まで章立てされています。\n※概要欄と章立てまでの確認で、動画本文の細部は未確認です。",
+   "category": "cn",
+   "champions": [
+    "Vayne",
+    "Zac",
+    "Graves",
+    "Pyke",
+    "Twisted Fate"
+   ],
+   "confidence": "概要欄・章立て確認まで",
+   "dateLabel": "12/26",
+   "id": 285,
+   "patchLabel": "19.2B",
+   "platform": "pc",
+   "sourceKey": "bilibili",
+   "sourceLabel": "云顶铲学家（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/zh-Hant/video/BV16NSnzPE1J/",
+   "title": "云顶铲学家：ヴェイン2構成の全面教学、韓国サーバー10位が61試合で約8割上位4位"
+  },
+  {
    "body": "ダブルアップでは、2人で均等に強くするより、強い側の盤面へアイテム素材を寄せるほうが勝ちやすい。キャノンで送れる間隔がコストで違うため、送る順を先に決めることが大事になる。\n・弱い側はドラフトでも強い側の欲しい素材を取る。\n・キャノンの再使用は1コスト2ラウンド後、2〜3コスト3ラウンド後、**4〜5コスト5ラウンド後**である。\n・3コスト以下は遅くとも3-6までに送り、4-2に核の4コストを送り合える状態を残す。\n・アーマリーは原則ゴールド優先で、経済が十分な場合やステージ5以降に素材が余る場合だけ例外にする。\n・基本形は「低コストリロール＋レベリング高コスト」か「レベリング×レベリング」で、2人とも負け進行オーグメントを取る形は避ける。",
    "category": "ja",
    "champions": [],
@@ -4633,7 +4720,7 @@
   }
  ],
  "meta": {
-  "last_check": "2026/12/26 4:42:58 JST",
+  "last_check": "2026/12/27 7:40:14 JST",
   "patch_status": "19.2B 適用済み",
   "stats_note": "キヤナ・ドレイヴン・ジャックス・ケイル・モルデカイザーは3サイトで上位一致。アッシュとクラシックはMetaTFT Platinum以上で上位（4.16／4.19）だがDiamond以上では後退（OP.GG 4.44／4.52、TFT Codex 4.31／4.38）。グォ・フォン ザヤはCodex Diamond以上で最良4.08だがOP.GGでは4.42と評価が分かれる。"
  },
@@ -4646,7 +4733,7 @@
       "entries": [
        {
         "champion": "Locke",
-        "change": "発動効果に体力回復100/100/600を追加（従来は回復なし）",
+        "change": "発動時に体力100/100/600回復を追加",
         "name": "ロック"
        }
       ],
@@ -4656,7 +4743,7 @@
       "entries": [
        {
         "champion": "Karthus",
-        "change": "対象キル時の再発動は70%効果のまま、最低40%の下限を追加",
+        "change": "対象を倒したときの再発動は70%効果で、最低40%を下回らない",
         "name": "カーサス"
        }
       ],
@@ -4666,11 +4753,11 @@
     "label": "チャンピオン"
    }
   ],
-  "contentsLabel": "12/21確認",
-  "contentsNote": "PBE暫定情報で、正式リリース時に変わる可能性がある",
-  "scheduleJst": "1/7（木）リリース予定・時刻未発表",
-  "scheduleNote": "公式予定日 1/6（太平洋時間）。19.2公式ノートで次回パッチは1/6までなしと案内されている",
-  "scheduleUrl": null,
+  "contentsLabel": "12/27確認",
+  "contentsNote": "PBE暫定情報で正式リリース時に変わる可能性がある。スミーチの紋章ビート数の項目は12/27確認時点でTFTipsに掲載なし",
+  "scheduleJst": "1/6（水）リリース予定・時刻未発表",
+  "scheduleNote": "19.2パッチノートで年明け1/6までパッチなしと案内。公式スケジュール表には19.3未掲載（12/27確認）",
+  "scheduleUrl": "https://support.riotgames.com/en-us/tft/events/patch-schedule-teamfight-tactics",
   "sourceLabel": "TFTips",
   "sourceUrl": "https://tftips.app/patches/19.3",
   "version": "19.3"
@@ -5383,8 +5470,8 @@
   }
  ],
  "status": {
-  "asOf": "2026-12-25T19:42:58.498Z",
-  "attemptedAt": "2026-12-25T19:36:28.800Z",
+  "asOf": "2026-12-26T22:40:14.539Z",
+  "attemptedAt": "2026-12-26T22:32:40.360Z",
   "error": null,
   "items": {},
   "key": "upstream",
