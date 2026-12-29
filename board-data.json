@@ -1,6 +1,83 @@
 {
  "cards": [
   {
+   "body": "Honglianが、アーティファクトを2個持たせたモルデカイザーを主軸に14連勝して1位を取った実戦動画である。連敗で報酬を回収してから反撃に転じる形で、全オーグメントがプリズマティックになる特殊な試合だった。\n・主火力はアーティファクト2個のモルデカイザーで、14連勝で押し切った。\n※タイトルと説明文の確認までで、装備の内訳は未確認である。特殊な試合条件のため、通常の構成の強さとは分けて見る必要がある。",
+   "category": "cn",
+   "champions": [
+    "Mordekaiser"
+   ],
+   "confidence": "投稿日は概算。タイトル・説明文確認まで",
+   "dateLabel": "12/25頃",
+   "id": 295,
+   "patchLabel": "19.2B",
+   "platform": "pc",
+   "sourceKey": null,
+   "sourceLabel": "Honglian（Honglian）実戦・YouTube転載",
+   "sourceUrl": "https://www.youtube.com/watch?v=koRfmnMbQXU",
+   "title": "Honglian実戦：アーティファクト2個のモルデカイザーで14連勝して1位"
+  },
+  {
+   "body": "手刃猫咪が、構成被り（同じ構成を狙う相手がいる状態）の損をどう見積もるかを扱う動画を12/25に出した。被ったときに駒を先に押さえるか利息を取るか、抱えたままリロールするか、2★を狙うかレベルを上げるかという判断が主題である。\n・判断は4点で、被りの損害、先取りと利息のどちらを優先するか、駒を抱えたままのリロールの是非、2★狙いとレベル上げの選択である。\n※タイトル確認までで、数値や結論は未確認である。",
+   "category": "cn",
+   "champions": [],
+   "confidence": "タイトル確認まで。版の明示がなく、両版共通の判断論の可能性がある",
+   "dateLabel": "12/25",
+   "id": 294,
+   "patchLabel": "19.2B",
+   "platform": "mobile",
+   "sourceKey": "bilibili",
+   "sourceLabel": "手刃猫咪（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/video/BV184SuzJEyi?spm_id_from=333.788.videopod.sections&vd_source=de181e98049942ecc49f4916fe828abf",
+   "title": "手刃猫咪：同じ構成を狙う相手がいるとどれだけ損か、先取りと利息・リロールとレベル上げの判断"
+  },
+  {
+   "body": "手刃猫咪がPC版Set 19のレディアントアイテム全体をティア分けし、「取ったら即決のもの」と「数値が大きく損なもの」を分けて評価する動画を12/25に出した。レディアント選択の場面で、見た目の強さではなく数値の割に合うかどうかで選ぶための整理である。\n・対象はレディアントアイテム全体で、即決級と割に合わないものが対比されている。\n※タイトル確認までで、個別アイテム名と順位は未確認である。",
+   "category": "cn",
+   "champions": [],
+   "confidence": "タイトル確認まで。個別の評価は未確認",
+   "dateLabel": "12/25",
+   "id": 293,
+   "patchLabel": "19.2B",
+   "platform": "pc",
+   "sourceKey": "bilibili",
+   "sourceLabel": "手刃猫咪（Bilibili）",
+   "sourceUrl": "https://www.bilibili.com/video/BV12XSMzkEg3/?spm_id_from=333.1387.homepage.video_card.click",
+   "title": "手刃猫咪：レディアントアイテムのティア評価、即決で取るものと数値が割に合わないものを分ける"
+  },
+  {
+   "body": "公式@TFTが、ライブ環境のエクスプロイトへの対応方針を12/27に示した。年末年始のため次のパッチは1月まで出ず、修正と悪用アカウントへの措置は1月第1週に進めるという。\n・悪用の定義は「不具合を意図的かつ継続的に悪用しようとすること」で、通常プレイで偶然起きた場合は含まない。\n・他プレイヤーの悪用を見た場合は、対象プレイヤーの詳細を含めてバグ報告するよう求めている。\n・次パッチ19.3は1/6予定で、それまで大きな修正は入らない見通しである。",
+   "category": "patch",
+   "champions": [],
+   "confidence": null,
+   "dateLabel": "12/27",
+   "id": 292,
+   "patchLabel": "19.2",
+   "platform": "pc",
+   "sourceKey": "tft",
+   "sourceLabel": "公式 @TFT",
+   "sourceUrl": "https://x.com/TFT/status/2137001355160231953",
+   "title": "公式@TFT：エクスプロイト悪用は1月第1週に修正とアカウント措置、通常プレイの偶発は対象外"
+  },
+  {
+   "body": "キヤナ構成が3サイトとも最上位級にそろい、12/28朝に1位だったアッシュはMetaTFT Platinum以上で2位へ下がった。アッシュとクラシックは、ランク帯が高いほど平均順位が後退する形が続いている。\n・MetaTFT（Platinum以上・直近3日・19.2b）は反逆者 キヤナが**平均4.15**で1位、アッシュは**4.17**で2位だった。\n・OP.GG（Diamond以上・19.2b）は反逆者 キヤナが**平均4.04**で最上位、アッシュは4.42だった。\n・TFT Codex（Diamond以上・直近7日・19.2）はキヤナとグォ・フォン ザヤがともに**平均4.13**で、Sティアはこの2構成だけだった。\n・クラシック ジン＆スレッシュはMetaTFT Platinum以上で4.23だが、Codex Diamond以上では4.42、OP.GG Diamond以上では4.55だった。\n・サイトごとに対象ランク帯と期間が違うため、数値は同じ土俵では比べられない。",
+   "category": "stats",
+   "champions": [
+    "Qiyana",
+    "Evelynn",
+    "Ashe",
+    "Xayah"
+   ],
+   "confidence": null,
+   "dateLabel": "12/29",
+   "id": 291,
+   "patchLabel": "19.2B",
+   "platform": "pc",
+   "sourceKey": "metatft,opgg,tftcodex",
+   "sourceLabel": "MetaTFT / OP.GG / TFT Codex",
+   "sourceUrl": "https://www.metatft.com/comps",
+   "title": "統計更新12/29：キヤナがMetaTFT Platinum以上4.15・OP.GG Diamond以上4.04で最上位、Codex Diamond以上はザヤと並ぶ4.13"
+  },
+  {
    "body": "PC版19.2Bの上位はアッシュとキヤナが軸で、サイトの対象ランク帯によって1位が入れ替わります。Diamond以上だけを見るCodexではザヤが平均順位で最上位ですが、使用率は低めです。\n・MetaTFT（Platinum以上・直近3日）はジャガーノート アッシュが**平均4.16**・上位4位率58.3%で1位、クラシック ジン＆スレッシュ（ジャズ3）が4.19、反逆者 キヤナが4.20で続きます。\n・OP.GG（Platinum以上・直近72時間）でもアッシュが**4.16**、キヤナが4.18で、MetaTFTと同じ並びです。\n・TFT Codex（Diamond以上・直近7日）はグォ・フォン ザヤが**4.11**、キヤナが4.15で、前回確認から数値に変化はありません。ザヤの使用率は1.7%と低く、キヤナの5.8%とは母数が違います。\n・ドレイヴン、モルデカイザー、ジャックスは3サイトとも上位圏に入り、環境の中心構成として一致しています。\n※MetaTFTとOP.GGは今回Platinum以上の数値で、前回のDiamond以上の数値とは対象が違うため直接比べられません。",
    "category": "stats",
    "champions": [
@@ -4738,9 +4815,9 @@
   }
  ],
  "meta": {
-  "last_check": "2026/12/28 7:42:05 JST",
-  "patch_status": "19.2B 適用済み",
-  "stats_note": "12/28朝確認。アッシュ・キヤナ・ドレイヴン・モルデカイザー・ジャックス・ケイル・クラシックはサイト間で盤面がほぼ一致し順位の傾向も近い。Codex（Diamond以上）だけザヤが平均4.11で最上位だが使用率1.7%と低い。MetaTFT・OP.GGはPlatinum以上のためDiamond以上のCodexと単純比較しない。"
+  "last_check": "2026/12/29 17:58:08 JST",
+  "patch_status": "19.2B 適用済み（次パッチ19.3は1/6予定）",
+  "stats_note": "キヤナ構成は3サイトとも最上位級で一致した。アッシュとクラシックはMetaTFT Platinum以上では上位だが、Diamond以上のCodex・OP.GGでは平均順位が後退し、ランク帯で評価が分かれる。盤面がほぼ一致する構成は同じgroupKeyで統一した。OP.GGは対象期間を確認できず、一部構成名は盤面から同定した。"
  },
  "nextPatch": {
   "categories": [
@@ -4751,7 +4828,7 @@
       "entries": [
        {
         "champion": "Locke",
-        "change": "スキルの発動効果に体力回復100/100/600が追加される",
+        "change": "発動効果の体力回復が100 / 100 / 600になる（変更前の数値は未確認）",
         "name": "ロック"
        }
       ],
@@ -4761,7 +4838,7 @@
       "entries": [
        {
         "champion": "Karthus",
-        "change": "キル時の再発動効果（70%）に最低40%の下限が追加される",
+        "change": "対象をキルしたとき70%の効果で再発動し、その下限が最低40%になる（変更前の下限は未確認）",
         "name": "カーサス"
        }
       ],
@@ -4769,20 +4846,59 @@
      }
     ],
     "label": "チャンピオン"
+   },
+   {
+    "count": 1,
+    "groups": [
+     {
+      "entries": [
+       {
+        "champion": null,
+        "change": "一時無効化中で、19.3向けにリワーク予定と公式19.2ノートに明記されている",
+        "name": "Star Power"
+       }
+      ],
+      "label": "変更"
+     }
+    ],
+    "label": "オーグメント"
    }
   ],
-  "contentsLabel": "12/28確認",
-  "contentsNote": "PBE暫定情報で正式リリース時に変わる可能性がある。12/28確認時点の掲載はチャンピオン2件のみで、前回掲載されていたスミーチの紋章獲得ビート数15→30の変更は今回のページにはなかった。",
+  "contentsLabel": "12/29確認",
+  "contentsNote": "PBE暫定情報で、正式リリース時に変わる可能性がある。TFTipsの掲載は12/29時点でチャンピオン2件のみだった",
   "scheduleJst": "1/6（水）リリース予定・時刻未発表",
-  "scheduleNote": "19.2パッチノートで1月6日まで次パッチなしと案内されている",
-  "scheduleUrl": null,
-  "sourceLabel": "TFTips",
+  "scheduleNote": "公式19.2パッチノートに、1/6まで次のパッチはないと明記されている",
+  "scheduleUrl": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/teamfight-tactics-patch-19-2/",
+  "sourceLabel": "TFTips／Riot公式19.2パッチノート",
   "sourceUrl": "https://tftips.app/patches/19.3",
   "version": "19.3"
  },
  "stats": [
   {
-   "avgPlace": 4.16,
+   "avgPlace": 4.15,
+   "board": [
+    "Qiyana",
+    "Evelynn",
+    "Gragas",
+    "Ekko",
+    "Graves",
+    "K'Sante",
+    "Kennen"
+   ],
+   "comp": "Renegade Qiyana",
+   "displayName": null,
+   "groupKey": "qiyana-evelynn",
+   "id": 1305,
+   "pickRate": null,
+   "scopeLabel": "Platinum以上・直近3日・19.2b・12/29確認",
+   "sourceLabel": "MetaTFT",
+   "sourceUrl": "https://www.metatft.com/comps",
+   "top4Rate": 57.2,
+   "traits": null,
+   "winRate": 13.9
+  },
+  {
+   "avgPlace": 4.17,
    "board": [
     "Ashe",
     "Annie",
@@ -4795,18 +4911,66 @@
    ],
    "comp": "Juggernaut Ashe",
    "displayName": null,
-   "groupKey": "ashe-juggernaut",
-   "id": 1287,
+   "groupKey": "juggernaut-ashe",
+   "id": 1306,
    "pickRate": null,
-   "scopeLabel": "Platinum以上・直近3日・19.2b・12/28確認",
+   "scopeLabel": "Platinum以上・直近3日・19.2b・12/29確認",
    "sourceLabel": "MetaTFT",
    "sourceUrl": "https://www.metatft.com/comps",
-   "top4Rate": 58.3,
+   "top4Rate": 57.9,
    "traits": null,
-   "winRate": 9.1
+   "winRate": 9.3
   },
   {
    "avgPlace": 4.19,
+   "board": [
+    "Draven",
+    "Kai'Sa",
+    "Braum",
+    "Swain",
+    "Vayne",
+    "Illaoi",
+    "Olaf"
+   ],
+   "comp": "Trickshot Draven Kai'Sa",
+   "displayName": "ILLBEATS ドレイヴン＆カイ＝サ",
+   "groupKey": "illbeats-draven-kaisa",
+   "id": 1307,
+   "pickRate": null,
+   "scopeLabel": "Platinum以上・直近3日・19.2b・12/29確認",
+   "sourceLabel": "MetaTFT",
+   "sourceUrl": "https://www.metatft.com/comps",
+   "top4Rate": 54.9,
+   "traits": null,
+   "winRate": 16.1
+  },
+  {
+   "avgPlace": 4.21,
+   "board": [
+    "Mordekaiser",
+    "Garen",
+    "Yorick",
+    "Nidalee",
+    "Rell",
+    "Mel",
+    "Viego",
+    "Karthus",
+    "Olaf"
+   ],
+   "comp": "Pentakill Mordekaiser Garen",
+   "displayName": null,
+   "groupKey": "pentakill-mordekaiser",
+   "id": 1308,
+   "pickRate": null,
+   "scopeLabel": "Platinum以上・直近3日・19.2b・12/29確認",
+   "sourceLabel": "MetaTFT",
+   "sourceUrl": "https://www.metatft.com/comps",
+   "top4Rate": 54.6,
+   "traits": null,
+   "winRate": 14.8
+  },
+  {
+   "avgPlace": 4.23,
    "board": [
     "Thresh",
     "Jhin",
@@ -4821,113 +4985,17 @@
    "comp": "Classical Thresh",
    "displayName": "クラシック ジン＆スレッシュ（ジャズ3）",
    "groupKey": "classical-jhin-thresh",
-   "id": 1288,
+   "id": 1309,
    "pickRate": null,
-   "scopeLabel": "Platinum以上・直近3日・19.2b・12/28確認",
+   "scopeLabel": "Platinum以上・直近3日・19.2b・12/29確認",
    "sourceLabel": "MetaTFT",
    "sourceUrl": "https://www.metatft.com/comps",
-   "top4Rate": 55.5,
-   "traits": "クラシック4・ジャズ3",
-   "winRate": 15.5
+   "top4Rate": 54.8,
+   "traits": "クラシック4・ジャズ3・アンコール2",
+   "winRate": 15.1
   },
   {
-   "avgPlace": 4.2,
-   "board": [
-    "Qiyana",
-    "Evelynn",
-    "Gragas",
-    "Ekko",
-    "Graves",
-    "K'Sante",
-    "Kennen"
-   ],
-   "comp": "Renegade Qiyana",
-   "displayName": null,
-   "groupKey": "qiyana-renegade",
-   "id": 1289,
-   "pickRate": null,
-   "scopeLabel": "Platinum以上・直近3日・19.2b・12/28確認",
-   "sourceLabel": "MetaTFT",
-   "sourceUrl": "https://www.metatft.com/comps",
-   "top4Rate": 56.3,
-   "traits": null,
-   "winRate": 13.5
-  },
-  {
-   "avgPlace": 4.22,
-   "board": [
-    "Draven",
-    "Braum",
-    "Kai'Sa",
-    "Swain",
-    "Vayne",
-    "Illaoi",
-    "Olaf"
-   ],
-   "comp": "Trickshot Draven",
-   "displayName": null,
-   "groupKey": "draven-illbeats",
-   "id": 1290,
-   "pickRate": null,
-   "scopeLabel": "Platinum以上・直近3日・19.2b・12/28確認",
-   "sourceLabel": "MetaTFT",
-   "sourceUrl": "https://www.metatft.com/comps",
-   "top4Rate": 54.3,
-   "traits": null,
-   "winRate": 16.1
-  },
-  {
-   "avgPlace": 4.22,
-   "board": [
-    "Mordekaiser",
-    "Garen",
-    "Yorick",
-    "Mel",
-    "Nidalee",
-    "Rell",
-    "Viego",
-    "Karthus",
-    "Olaf"
-   ],
-   "comp": "Pentakill Mordekaiser",
-   "displayName": null,
-   "groupKey": "mordekaiser-pentakill",
-   "id": 1291,
-   "pickRate": null,
-   "scopeLabel": "Platinum以上・直近3日・19.2b・12/28確認",
-   "sourceLabel": "MetaTFT",
-   "sourceUrl": "https://www.metatft.com/comps",
-   "top4Rate": 54.6,
-   "traits": null,
-   "winRate": 14.7
-  },
-  {
-   "avgPlace": 4.24,
-   "board": [
-    "Kayle",
-    "Yorick",
-    "Mel",
-    "Locke",
-    "Smeech",
-    "Bard",
-    "Galio",
-    "Swain",
-    "Olaf"
-   ],
-   "comp": "Swiftstriker Kayle",
-   "displayName": null,
-   "groupKey": "kayle-yorick",
-   "id": 1292,
-   "pickRate": null,
-   "scopeLabel": "Platinum以上・直近3日・19.2b・12/28確認",
-   "sourceLabel": "MetaTFT",
-   "sourceUrl": "https://www.metatft.com/comps",
-   "top4Rate": 56.3,
-   "traits": null,
-   "winRate": 9.8
-  },
-  {
-   "avgPlace": 4.27,
+   "avgPlace": 4.23,
    "board": [
     "Jax",
     "Seraphine",
@@ -4940,90 +5008,90 @@
    ],
    "comp": "Bodyguard Jax",
    "displayName": null,
-   "groupKey": "jax-bodyguard",
-   "id": 1293,
+   "groupKey": "bodyguard-jax",
+   "id": 1310,
    "pickRate": null,
-   "scopeLabel": "Platinum以上・直近3日・19.2b・12/28確認",
-   "sourceLabel": "MetaTFT",
-   "sourceUrl": "https://www.metatft.com/comps",
-   "top4Rate": 53.9,
-   "traits": null,
-   "winRate": 17.4
-  },
-  {
-   "avgPlace": 4.29,
-   "board": [
-    "Jinx",
-    "Shyvana",
-    "Yuumi",
-    "Mel",
-    "Smeech",
-    "Braum",
-    "Galio",
-    "Annie",
-    "Lucian"
-   ],
-   "comp": "Jazz Jinx",
-   "displayName": null,
-   "groupKey": "jinx-jazz",
-   "id": 1294,
-   "pickRate": null,
-   "scopeLabel": "Platinum以上・直近3日・19.2b・12/28確認",
+   "scopeLabel": "Platinum以上・直近3日・19.2b・12/29確認",
    "sourceLabel": "MetaTFT",
    "sourceUrl": "https://www.metatft.com/comps",
    "top4Rate": 54.6,
    "traits": null,
-   "winRate": 11
+   "winRate": 17.7
   },
   {
-   "avgPlace": 4.16,
+   "avgPlace": 4.27,
    "board": [
-    "Ashe",
-    "Annie",
-    "Lulu",
-    "Taric",
-    "Zac",
-    "Syndra",
-    "Ziggs",
-    "Yorick"
+    "Malzahar",
+    "Amumu",
+    "Alune",
+    "Ekko",
+    "Braum",
+    "Lux",
+    "Neeko"
    ],
-   "comp": "Juggernaut Ashe",
+   "comp": "Prodigy Malzahar",
    "displayName": null,
-   "groupKey": "ashe-juggernaut",
-   "id": 1295,
+   "groupKey": "prodigy-malzahar",
+   "id": 1311,
    "pickRate": null,
-   "scopeLabel": "Platinum以上・直近72時間・19.2b・12/28確認",
-   "sourceLabel": "OP.GG",
-   "sourceUrl": null,
-   "top4Rate": 58.12,
+   "scopeLabel": "Platinum以上・直近3日・19.2b・12/29確認",
+   "sourceLabel": "MetaTFT",
+   "sourceUrl": "https://www.metatft.com/comps",
+   "top4Rate": 54.1,
+   "traits": null,
+   "winRate": 13.5
+  },
+  {
+   "avgPlace": 4.27,
+   "board": [
+    "Kayle",
+    "Yorick",
+    "Locke",
+    "Mel",
+    "Smeech",
+    "Bard",
+    "Galio",
+    "Swain",
+    "Olaf"
+   ],
+   "comp": "Swiftstriker Kayle",
+   "displayName": null,
+   "groupKey": "kayle-yorick",
+   "id": 1312,
+   "pickRate": null,
+   "scopeLabel": "Platinum以上・直近3日・19.2b・12/29確認",
+   "sourceLabel": "MetaTFT",
+   "sourceUrl": "https://www.metatft.com/comps",
+   "top4Rate": 55.6,
    "traits": null,
    "winRate": 9.4
   },
   {
-   "avgPlace": 4.18,
+   "avgPlace": 4.13,
    "board": [
-    "Qiyana",
+    "Kennen",
     "Gragas",
-    "Evelynn",
-    "Graves",
+    "Qiyana",
     "Ekko",
+    "Evelynn",
     "K'Sante",
-    "Kennen"
+    "Aurora",
+    "Graves"
    ],
-   "comp": "Renegade Qiyana",
+   "comp": "True Damage Qiyana & Evelynn",
    "displayName": null,
-   "groupKey": "qiyana-renegade",
-   "id": 1296,
-   "pickRate": null,
-   "scopeLabel": "Platinum以上・直近72時間・19.2b・12/28確認",
-   "sourceLabel": "OP.GG",
-   "sourceUrl": "https://op.gg/ko/tft/meta-trends/comps?deckId=4852cfb894cbd33aa7a0de965c9e15fd&region=global&tier=PLATINUM%2B&window=72&version=set19-v54&runId=20261227T145225Z",
-   "top4Rate": 56.66,
-   "traits": null,
-   "winRate": 13.64
+   "groupKey": "qiyana-evelynn",
+   "id": 1313,
+   "pickRate": 6,
+   "scopeLabel": "Diamond以上・直近7日・19.2・12/29確認",
+   "sourceLabel": "TFT Codex",
+   "sourceUrl": "https://tftcodex.com/comps/true-damage-qiyana-evelynn.html",
+   "top4Rate": 57.6,
+   "traits": "反逆者4・True Damage3・ボディーガード2・ジャガーノート2・Heartsteel1",
+   "winRate": 14.2
   },
   {
-   "avgPlace": 4.11,
+   "avgPlace": 4.13,
    "board": [
     "K'Sante",
     "Alune",
@@ -5037,42 +5105,18 @@
    ],
    "comp": "Gu Feng Xayah & Wukong",
    "displayName": null,
-   "groupKey": "xayah-gu-feng",
-   "id": 1297,
-   "pickRate": 1.7,
-   "scopeLabel": "Diamond以上・直近7日（12/21–27）・19.2・12/28確認",
+   "groupKey": "gu-feng-xayah",
+   "id": 1314,
+   "pickRate": 1.6,
+   "scopeLabel": "Diamond以上・直近7日・19.2・12/29確認",
    "sourceLabel": "TFT Codex",
    "sourceUrl": "https://tftcodex.com/comps/gu-feng-xayah-wukong.html",
-   "top4Rate": 55.8,
+   "top4Rate": 55.4,
    "traits": "グォ・フォン4・マネージャー3・ボディーガード2・Heartsteel2",
-   "winRate": 19.4
+   "winRate": 19
   },
   {
-   "avgPlace": 4.15,
-   "board": [
-    "Kennen",
-    "Gragas",
-    "Qiyana",
-    "Ekko",
-    "Evelynn",
-    "K'Sante",
-    "Aurora",
-    "Graves"
-   ],
-   "comp": "True Damage Qiyana & Evelynn",
-   "displayName": null,
-   "groupKey": "qiyana-renegade",
-   "id": 1298,
-   "pickRate": 5.8,
-   "scopeLabel": "Diamond以上・直近7日（12/21–27）・19.2・12/28確認",
-   "sourceLabel": "TFT Codex",
-   "sourceUrl": "https://tftcodex.com/comps/true-damage-qiyana-evelynn.html",
-   "top4Rate": 57.2,
-   "traits": "反逆者4・True Damage3・ボディーガード2・ジャガーノート2・Heartsteel1",
-   "winRate": 13.9
-  },
-  {
-   "avgPlace": 4.24,
+   "avgPlace": 4.25,
    "board": [
     "Olaf",
     "Illaoi",
@@ -5084,15 +5128,15 @@
    ],
    "comp": "Illbeats Draven & Braum",
    "displayName": null,
-   "groupKey": "draven-illbeats",
-   "id": 1299,
-   "pickRate": 6.4,
-   "scopeLabel": "Diamond以上・直近7日（12/21–27）・19.2・12/28確認",
+   "groupKey": "illbeats-draven-kaisa",
+   "id": 1315,
+   "pickRate": 6.9,
+   "scopeLabel": "Diamond以上・直近7日・19.2・12/29確認",
    "sourceLabel": "TFT Codex",
-   "sourceUrl": "https://tftcodex.com/comps/",
-   "top4Rate": 53.9,
-   "traits": null,
-   "winRate": 16.8
+   "sourceUrl": "https://tftcodex.com/comps/illbeats-draven-braum.html",
+   "top4Rate": 53.7,
+   "traits": "ILLBEATS3・トリックショット3・ロック3・フロントマン2・ジャガーノート2",
+   "winRate": 16.7
   },
   {
    "avgPlace": 4.29,
@@ -5102,7 +5146,6 @@
     "Viego",
     "Garen",
     "Mel",
-    "Kayle",
     "Yorick",
     "Mordekaiser",
     "Nidalee",
@@ -5110,18 +5153,18 @@
    ],
    "comp": "Pentakill Mordekaiser & Kayle with Rell",
    "displayName": null,
-   "groupKey": "mordekaiser-pentakill",
-   "id": 1300,
-   "pickRate": 2.8,
-   "scopeLabel": "Diamond以上・直近7日（12/21–27）・19.2・12/28確認",
+   "groupKey": "pentakill-mordekaiser",
+   "id": 1316,
+   "pickRate": 2.6,
+   "scopeLabel": "Diamond以上・直近7日・19.2・12/29確認",
    "sourceLabel": "TFT Codex",
    "sourceUrl": "https://tftcodex.com/comps/",
-   "top4Rate": 53,
+   "top4Rate": 53.1,
    "traits": null,
-   "winRate": 15.2
+   "winRate": 14.9
   },
   {
-   "avgPlace": 4.3,
+   "avgPlace": 4.31,
    "board": [
     "Kennen",
     "Lillia",
@@ -5134,15 +5177,15 @@
    ],
    "comp": "Bodyguard Jax & Nasus",
    "displayName": null,
-   "groupKey": "jax-bodyguard",
-   "id": 1301,
-   "pickRate": 6.7,
-   "scopeLabel": "Diamond以上・直近7日（12/21–27）・19.2・12/28確認",
+   "groupKey": "bodyguard-jax",
+   "id": 1317,
+   "pickRate": 6.6,
+   "scopeLabel": "Diamond以上・直近7日・19.2・12/29確認",
    "sourceLabel": "TFT Codex",
-   "sourceUrl": "https://tftcodex.com/comps/",
-   "top4Rate": 53.4,
-   "traits": null,
-   "winRate": 18.2
+   "sourceUrl": "https://tftcodex.com/comps/bodyguard-jax-nasus.html",
+   "top4Rate": 53.2,
+   "traits": "ボディーガード6・EDM2・Heartsteel1",
+   "winRate": 18.1
   },
   {
    "avgPlace": 4.35,
@@ -5156,20 +5199,20 @@
     "Zac",
     "Yorick"
    ],
-   "comp": "Beach Pop Ashe & Annie",
+   "comp": "Juggernaut Ashe & Annie",
    "displayName": null,
-   "groupKey": "ashe-juggernaut",
-   "id": 1302,
-   "pickRate": 2.1,
-   "scopeLabel": "Diamond以上・直近7日（12/21–27）・19.2・12/28確認",
+   "groupKey": "juggernaut-ashe",
+   "id": 1318,
+   "pickRate": 2,
+   "scopeLabel": "Diamond以上・直近7日・19.2・12/29確認",
    "sourceLabel": "TFT Codex",
-   "sourceUrl": "https://tftcodex.com/comps/",
-   "top4Rate": 54.5,
-   "traits": null,
-   "winRate": 7.3
+   "sourceUrl": "https://tftcodex.com/comps/beach-pop-ashe-annie.html",
+   "top4Rate": 54.6,
+   "traits": "ジャガーノート4・ビーチポップ4・アーケイニスト2・コレオグラファー2・ハイパーポップ2",
+   "winRate": 7.4
   },
   {
-   "avgPlace": 4.37,
+   "avgPlace": 4.38,
    "board": [
     "Olaf",
     "Bard",
@@ -5184,17 +5227,17 @@
    "comp": "Pentakill Kayle & Yorick",
    "displayName": null,
    "groupKey": "kayle-yorick",
-   "id": 1303,
-   "pickRate": 5.3,
-   "scopeLabel": "Diamond以上・直近7日（12/21–27）・19.2・12/28確認",
+   "id": 1319,
+   "pickRate": 5.5,
+   "scopeLabel": "Diamond以上・直近7日・19.2・12/29確認",
    "sourceLabel": "TFT Codex",
    "sourceUrl": "https://tftcodex.com/comps/",
-   "top4Rate": 53.3,
+   "top4Rate": 53.2,
    "traits": null,
-   "winRate": 8.5
+   "winRate": 8.4
   },
   {
-   "avgPlace": 4.4,
+   "avgPlace": 4.42,
    "board": [
     "Lucian",
     "Nasus",
@@ -5209,14 +5252,206 @@
    "comp": "Classical Jhin & Thresh",
    "displayName": "クラシック ジン＆スレッシュ（ジャズ3）",
    "groupKey": "classical-jhin-thresh",
-   "id": 1304,
-   "pickRate": 5.6,
-   "scopeLabel": "Diamond以上・直近7日（12/21–27）・19.2・12/28確認",
+   "id": 1320,
+   "pickRate": 5.5,
+   "scopeLabel": "Diamond以上・直近7日・19.2・12/29確認",
    "sourceLabel": "TFT Codex",
    "sourceUrl": "https://tftcodex.com/comps/",
-   "top4Rate": 51.2,
-   "traits": "クラシック4・ジャズ3",
-   "winRate": 13.7
+   "top4Rate": 50.7,
+   "traits": "クラシック4・ジャズ3・アンコール2",
+   "winRate": 13.5
+  },
+  {
+   "avgPlace": 4.04,
+   "board": [
+    "Evelynn",
+    "Qiyana",
+    "Gragas",
+    "Ekko",
+    "Graves",
+    "K'Sante",
+    "Kennen"
+   ],
+   "comp": "Renegade Qiyana",
+   "displayName": null,
+   "groupKey": "qiyana-evelynn",
+   "id": 1321,
+   "pickRate": null,
+   "scopeLabel": "Diamond以上・19.2b・12/29確認",
+   "sourceLabel": "OP.GG",
+   "sourceUrl": "https://op.gg/tft/meta-trends/comps?tier=Diamond%2B",
+   "top4Rate": 59.42,
+   "traits": null,
+   "winRate": 14.96
+  },
+  {
+   "avgPlace": 4.31,
+   "board": [
+    "Draven",
+    "Kai'Sa",
+    "Braum",
+    "Swain",
+    "Vayne",
+    "Illaoi",
+    "Olaf"
+   ],
+   "comp": "Illbeats Draven/Kai'Sa",
+   "displayName": null,
+   "groupKey": "illbeats-draven-kaisa",
+   "id": 1322,
+   "pickRate": null,
+   "scopeLabel": "Diamond以上・19.2b・12/29確認",
+   "sourceLabel": "OP.GG",
+   "sourceUrl": "https://op.gg/tft/meta-trends/comps?tier=Diamond%2B",
+   "top4Rate": 52.43,
+   "traits": null,
+   "winRate": 16.34
+  },
+  {
+   "avgPlace": 4.29,
+   "board": [
+    "Jax",
+    "Seraphine",
+    "Nasus",
+    "Lillia",
+    "Vi",
+    "Leona",
+    "K'Sante",
+    "Kennen"
+   ],
+   "comp": "Bodyguard Jax",
+   "displayName": null,
+   "groupKey": "bodyguard-jax",
+   "id": 1323,
+   "pickRate": null,
+   "scopeLabel": "Diamond以上・19.2b・12/29確認",
+   "sourceLabel": "OP.GG",
+   "sourceUrl": "https://op.gg/tft/meta-trends/comps?tier=Diamond%2B",
+   "top4Rate": 53.57,
+   "traits": null,
+   "winRate": 18.61
+  },
+  {
+   "avgPlace": 4.38,
+   "board": [
+    "Kayle",
+    "Yorick",
+    "Locke",
+    "Mel",
+    "Smeech",
+    "Bard",
+    "Galio",
+    "Swain",
+    "Olaf"
+   ],
+   "comp": "Swiftstriker Kayle",
+   "displayName": null,
+   "groupKey": "kayle-yorick",
+   "id": 1324,
+   "pickRate": null,
+   "scopeLabel": "Diamond以上・19.2b・12/29確認",
+   "sourceLabel": "OP.GG",
+   "sourceUrl": "https://op.gg/tft/meta-trends/comps?tier=Diamond%2B",
+   "top4Rate": 53.53,
+   "traits": null,
+   "winRate": 7.89
+  },
+  {
+   "avgPlace": 4.42,
+   "board": [
+    "Ashe",
+    "Annie",
+    "Lulu",
+    "Taric",
+    "Zac",
+    "Syndra",
+    "Ziggs",
+    "Yorick"
+   ],
+   "comp": "Juggernaut Ashe",
+   "displayName": null,
+   "groupKey": "juggernaut-ashe",
+   "id": 1325,
+   "pickRate": null,
+   "scopeLabel": "Diamond以上・19.2b・12/29確認",
+   "sourceLabel": "OP.GG",
+   "sourceUrl": "https://op.gg/tft/meta-trends/comps?tier=Diamond%2B",
+   "top4Rate": 53.22,
+   "traits": null,
+   "winRate": 7.16
+  },
+  {
+   "avgPlace": 4.49,
+   "board": [
+    "Malzahar",
+    "Amumu",
+    "Alune",
+    "Ekko",
+    "Braum",
+    "Lux",
+    "Neeko"
+   ],
+   "comp": "Prodigy Malzahar",
+   "displayName": null,
+   "groupKey": "prodigy-malzahar",
+   "id": 1326,
+   "pickRate": null,
+   "scopeLabel": "Diamond以上・19.2b・12/29確認",
+   "sourceLabel": "OP.GG",
+   "sourceUrl": "https://op.gg/tft/meta-trends/comps?tier=Diamond%2B",
+   "top4Rate": 49.57,
+   "traits": null,
+   "winRate": 13.29
+  },
+  {
+   "avgPlace": 4.5,
+   "board": [
+    "Xayah",
+    "Wukong",
+    "Janna",
+    "Lee Sin",
+    "Dr. Mundo",
+    "Miss Fortune",
+    "Leona",
+    "Alune",
+    "K'Sante"
+   ],
+   "comp": "Gu Feng Xayah",
+   "displayName": null,
+   "groupKey": "gu-feng-xayah",
+   "id": 1327,
+   "pickRate": null,
+   "scopeLabel": "Diamond以上・19.2b・12/29確認",
+   "sourceLabel": "OP.GG",
+   "sourceUrl": "https://op.gg/tft/meta-trends/comps?tier=Diamond%2B",
+   "top4Rate": 49.14,
+   "traits": null,
+   "winRate": 14.56
+  },
+  {
+   "avgPlace": 4.55,
+   "board": [
+    "Jhin",
+    "Thresh",
+    "Vladimir",
+    "Mel",
+    "Galio",
+    "K'Sante",
+    "Nasus",
+    "Lucian",
+    "Smeech"
+   ],
+   "comp": "Classical Jhin",
+   "displayName": "クラシック ジン＆スレッシュ（ジャズ3）",
+   "groupKey": "classical-jhin-thresh",
+   "id": 1328,
+   "pickRate": null,
+   "scopeLabel": "Diamond以上・19.2b・12/29確認",
+   "sourceLabel": "OP.GG",
+   "sourceUrl": "https://op.gg/tft/meta-trends/comps?tier=Diamond%2B",
+   "top4Rate": 48.42,
+   "traits": "クラシック4・ジャズ3・アンコール2",
+   "winRate": 12.64
   }
  ]
 }
